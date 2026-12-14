@@ -1,4 +1,3 @@
-# flipper-rainbow-led
 # Rainbow LED
 
 RGB LED controller for Flipper Zero with multiple lighting modes and adjustable speed and brightness.
