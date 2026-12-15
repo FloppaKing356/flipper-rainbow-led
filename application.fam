@@ -6,7 +6,7 @@ App(
     stack_size=4 * 1024,
     fap_category="Misc",
     fap_icon="rainbow_led.png",
-    fap_version="0.5",
+    fap_version="0.6",
     fap_author="@Floppa_King_Really",
-    fap_description="RGB LED controller with 15 lighting modes and vibro settings",
+    fap_description="RGB LED controller with 15 lighting modes and settings",
 )
