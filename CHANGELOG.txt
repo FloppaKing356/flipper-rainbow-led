@@ -1,2 +1,9 @@
+## v0.5
+- Expanded to 15 lighting modes (Fire, SOS, Cyberpunk, Heartbeat, Lightning, Matrix, Sunset, Ocean, Disco, Beacon).
+- Added Double Vibro toggle to Settings.
+
+## v0.4
+- Added Settings menu and stabilized Police/Strobe flash timing across all speeds.
+
 ## v0.3
 - Initial release with 5 lighting modes, speed/brightness controls, and main menu.
